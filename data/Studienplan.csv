@@ -1,0 +1,91 @@
+Semester_VZ;Semester_TZ1;Semester_TZ2;Modul;Kurscode;Kursname;ECTS-Punkte;Prüfungsform
+1. Semester;1. Semester;1. Semester;Artificial Intelligence;DLBDSEAIS01-01_D;Artificial Intelligence;5;Klausur
+1. Semester;1. Semester;1. Semester;Einführung in die Programmierung mit Python;DLBDSIPWP01_D;Einführung in die Programmierung mit Python;5;Klausur
+1. Semester;1. Semester;1. Semester;Mathematik: Analysis;DLBBIMD01;Mathematik: Analysis;5;Klausur
+1. Semester;1. Semester;2. Semester;Einführung in das wissenschaftliche Arbeiten für IT und Technik;DLBWIRITT01;"Einführung in das wissenschaftliche Arbeiten für
+IT und Technik";5;Advanced Workbook
+1. Semester;1. Semester;2. Semester;"Projekt: Objektorientierte und funktionale Programmierung mit
+Python";DLBDSOOFPP01_D;"Projekt: Objektorientierte und funktionale
+Programmierung mit Python";5;Portfolio
+1. Semester;2. Semester;2. Semester;WAHLPFLICHTBEREICH D;;Bitte wählen…;5;
+2. Semester;2. Semester;3. Semester;Mathematik: Lineare Algebra;DLBBIM01;Mathematik: Lineare Algebra;5;Klausur
+2. Semester;2. Semester;3. Semester;Statistik - Wahrscheinlichkeit und deskriptive Statistik;DLBDSSPDS01_D;"Statistik - Wahrscheinlichkeit und deskriptive
+Statistik";5;Klausur / Advanced Workbook
+2. Semester;2. Semester;3. Semester;Statistik - Induktive Statistik;DLBDSSIS01_D;Statistik - Induktive Statistik;5;Klausur
+2. Semester;3. Semester;4. Semester;Cloud Computing;DLBDSCC01_D;Cloud Computing;5;Klausur
+2. Semester;3. Semester;4. Semester;Projekt: Cloud Programming;DLBSEPCP01_D;Projekt: Cloud Programming;5;Portfolio
+2. Semester;3. Semester;4. Semester;WAHLPFLICHTBEREICH D;;Bitte wählen…;5;
+3. Semester;3. Semester;5. Semester;Maschinelles Lernen - Supervised Learning;DLBDSMLSL01_D;Maschinelles Lernen - Supervised Learning;5;Klausur
+3. Semester;3. Semester;5. Semester;"Maschinelles Lernen - Unsupervised Learning und Feature
+Engineering";DLBDSMLUSL01_D;"Maschinelles Lernen - Unsupervised Learning und
+Feature Engineering";5;Fallstudie
+3. Semester;4. Semester;5. Semester;Neuronale Netze und Deep Learning;DLBDSNNDL01-01_D;Neuronale Netze und Deep Learning;5;Fachpräsentation
+3. Semester;4. Semester;6. Semester;Einführung in Computer Vision;DLBAIICV01_D;Einführung in Computer Vision;5;Klausur
+3. Semester;4. Semester;6. Semester;Projekt: Computer Vision;DLBAIPCV01_D;Projekt: Computer Vision;5;Projektbericht
+3. Semester;4. Semester;6. Semester;WAHLPFLICHTBEREICH D;;Bitte wählen…;5;
+4. Semester;5. Semester;7. Semester;Einführung in das Reinforcement Learning;DLBAIIRL01_D;Einführung in das Reinforcement Learning;5;Klausur
+4. Semester;5. Semester;7. Semester;Einführung in Datenschutz und IT-Sicherheit;DLBISIC01;Einführung in Datenschutz und IT-Sicherheit;5;Klausur
+4. Semester;5. Semester;7. Semester;Ethische und rechtliche Aspekte in der KI;DLBAIBEELAAI01_D;Ethische und rechtliche Aspekte in der KI;5;Klausur
+4. Semester;5. Semester;8. Semester;Einführung in NLP;DLBAIINLP01_D;Einführung in NLP;5;Klausur
+4. Semester;5. Semester;8. Semester;Projekt: NLP;DLBAIPNLP01_D;Projekt: NLP;5;Projektbericht
+4. Semester;6. Semester;8. Semester;WAHLPFLICHTBEREICH D;;Bitte wählen…;5;
+5. Semester;6. Semester;9. Semester;Seminar: Ethische Innovation;DLBAIBESEI01_D;Seminar: Ethische Innovation;5;Seminararbeit
+5. Semester;6. Semester;9. Semester;WAHLPFLICHTBEREICH A;;Bitte wählen…;5;
+5. Semester;6. Semester;9. Semester;WAHLPFLICHTBEREICH B;;Bitte wählen…;10;
+5. Semester;6. Semester;9. Semester;Projekt: Edge AI;DLBAIPEAI01_D;Projekt: Edge AI;5;
+5. Semester;7. Semester;9. Semester;WAHLPFLICHTBEREICH D;;Bitte wählen…;5;
+6. Semester;7. Semester;10. Semester;WAHLPFLICHTBEREICH C;;Bitte wählen…;10;
+6. Semester;7. Semester;10. Semester;Model Engineering;DLBDSME01_D;Model Engineering;5;Fallstudie
+6. Semester;8. Semester;11. Semester;WAHLPFLICHTBEREICH D;;Bitte wählen…;5;
+6. Semester;8. Semester;12. Semester;Bachelorarbeit;BBAK01;Bachelorarbeit;9;Bachelorarbeit
+6. Semester;8. Semester;12. Semester;Bachelorarbeit;BBAK02;Kolloquium;1;Kolloquium
+;;;;;;;
+;;;WAHLPFLICHTBEREICH A;;Bitte wählen…;;
+;;;WAHLPFLICHTBEREICH A;;Einführung in die Robotik;5;
+;;;WAHLPFLICHTBEREICH A;;Augmented, Mixed und Virtual Reality;5;
+;;;WAHLPFLICHTBEREICH A;;Data Engineering;5;
+;;;WAHLPFLICHTBEREICH A;;Ethik und Nachhaltigkeit in der IT;5;
+;;;WAHLPFLICHTBEREICH A;;Data Quality and Data Wrangling;5;
+;;;WAHLPFLICHTBEREICH A;;Fertigungsverfahren Industrie 4.0;5;
+;;;WAHLPFLICHTBEREICH A;;Mechanik - Kinematik;5;
+;;;WAHLPFLICHTBEREICH A;;IT-Architekturmanagement;5;
+;;;WAHLPFLICHTBEREICH B;;Bitte wählen…;;
+;;;WAHLPFLICHTBEREICH B;;Mobile Robotik;5;
+;;;WAHLPFLICHTBEREICH B;;Embedded Systems;5;
+;;;WAHLPFLICHTBEREICH B;;Projekt: X-Reality;5;
+;;;WAHLPFLICHTBEREICH B;;User Experience;5;
+;;;WAHLPFLICHTBEREICH B;;Project: AWS - Cloud Essentials;5;
+;;;WAHLPFLICHTBEREICH B;;Project: AWS - Cloud Advanced;5;
+;;;WAHLPFLICHTBEREICH B;;Experience Psychology;5;
+;;;WAHLPFLICHTBEREICH B;;Human-Computer Interaction;5;
+;;;WAHLPFLICHTBEREICH B;;Business Intelligence;5;
+;;;WAHLPFLICHTBEREICH B;;Projekt: Business Intelligence;5;
+;;;WAHLPFLICHTBEREICH B;;Automatisierung und Robotics;5;
+;;;WAHLPFLICHTBEREICH B;;Digitale Signalverarbeitung;5;
+;;;WAHLPFLICHTBEREICH B;;UX-Projekt;5;
+;;;WAHLPFLICHTBEREICH B;;Sensorik;5;
+;;;WAHLPFLICHTBEREICH B;;Datenmodellierung und Datenbanksysteme;5;
+;;;WAHLPFLICHTBEREICH B;;Big-Data-Technologien;5;
+;;;WAHLPFLICHTBEREICH C;;Bitte wählen…;;
+;;;WAHLPFLICHTBEREICH C;;Projekt: Angewandte Robotik mit Robotik-Plattformen;5;
+;;;WAHLPFLICHTBEREICH C;;Seminar: Mensch-Maschinen-Interaktion;5;
+;;;WAHLPFLICHTBEREICH C;;Einführung in Motion Capturing und Tracking;5;
+;;;WAHLPFLICHTBEREICH C;;Projekt: AI in XR;5;
+;;;WAHLPFLICHTBEREICH C;;Data Science Software Engineering;5;
+;;;WAHLPFLICHTBEREICH C;;Projekt: Vom Modell zum Produktivsystem;5;
+;;;WAHLPFLICHTBEREICH C;;Seminar: Ethische und gesellschaftliche Aspekte von XR;5;
+;;;WAHLPFLICHTBEREICH C;;Interkulturelle und ethische Handlungskompetenzen;5;
+;;;WAHLPFLICHTBEREICH C;;Advanced Data Analysis;5;
+;;;WAHLPFLICHTBEREICH C;;Projekt: Datenanalyse;5;
+;;;WAHLPFLICHTBEREICH C;;Self-Driving Vehicles;5;
+;;;WAHLPFLICHTBEREICH C;;Seminar: Current Topics and Trends in Self-Driving Technology;5;
+;;;WAHLPFLICHTBEREICH C;;Studium Generale I;5;
+;;;WAHLPFLICHTBEREICH C;;Studium Generale II;5;
+;;;WAHLPFLICHTBEREICH D;;Bitte wählen…;;
+;;;WAHLPFLICHTBEREICH D;;Praktikum: Bachelor Data Science und KI;30;
+;;;WAHLPFLICHTBEREICH D;;Kollaboratives Arbeiten;5;
+;;;WAHLPFLICHTBEREICH D;;Projekt: KI-Exzellenz mit kreativen Prompt-Techniken;5;
+;;;WAHLPFLICHTBEREICH D;;Digitale Business-Modelle;5;
+;;;WAHLPFLICHTBEREICH D;;Projekt: Digitale Business-Modelle;5;
+;;;WAHLPFLICHTBEREICH D;;Projekt: Generative KI im Unternehmenskontext;5;
+;;;WAHLPFLICHTBEREICH D;;Personal Skills;5;
